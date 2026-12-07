@@ -1,0 +1,415 @@
+2026-12-01 22:39:24,138 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-01 22:39:24,162 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-01 22:39:24,187 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-01 22:39:24,187 [INFO] yaoyao: 评估结果: === 600000 @ 2026-11-10 ===
+形态: T (confirmed)  置信度: 0.63
+结构: RANGE_STRUCT  持续: 1 日 (since 2026-11-10)
+命中信号: —
+理由: 无明确趋势方向，均线缠绕/箱体整理或突破待确认
+关键位: 突破 10.85 / 支撑 9.45 / 压力 10.85
+指标: MA5=10.67 MA10=10.29 MA20=9.94 MA60=9.80 | RSI6=95.75 ADX=35.16 | DIF=0.27 DEA=0.13 HIST=0.28 | BIAS6=3.76 量比=0.96
+2026-12-01 22:40:27,278 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-01 22:40:27,305 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side="bear", event_degree=0.8, event_note="立案调查", params_override=map[], strict_mode=false)
+2026-12-01 22:40:27,311 [INFO] yaoyao: 600000 @ 2026-11-10 -> E conf=0.80 hits=[]
+2026-12-01 22:40:27,311 [INFO] yaoyao: 评估结果: === 600000 @ 2026-11-10 ===
+形态: E (confirmed)  置信度: 0.80
+结构: RANGE_STRUCT  持续: 0 日
+命中信号: —
+理由: manual_event，bear 影响度 0.80，技术信号失效，窗口至 2026-11-10
+关键位: 突破 10.85 / 支撑 9.45 / 压力 10.85
+指标: MA5=10.67 MA10=10.29 MA20=9.94 MA60=9.80 | RSI6=95.75 ADX=35.16 | DIF=0.27 DEA=0.13 HIST=0.28 | BIAS6=3.76 量比=0.96
+事件: [manual_event] bear 影响度 0.80 窗口至 2026-11-10 来源 manual 摘要: 立案调查
+2026-12-01 22:40:27,312 [INFO] yaoyao: 报告已写入 report.txt
+2026-12-01 22:40:42,928 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-01 22:40:42,948 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=true)
+2026-12-01 22:40:42,952 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-02 08:10:54,656 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-02 08:10:54,679 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-02 08:10:54,682 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-02 09:34:38,838 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-02 09:34:38,861 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-02 09:34:38,867 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-02 09:39:04,243 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-02 09:39:04,259 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-02 09:39:12,865 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-02 09:42:14,528 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-02 09:42:14,557 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="sh.600000", trade_date="2026-11-30", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-02 09:42:19,330 [INFO] yaoyao: 600000 @ 2026-11-30 -> L+ conf=0.53 hits=[S8 S13]
+2026-12-02 09:42:19,334 [INFO] yaoyao: 报告已写入 C:\Users\mengx\AppData\Local\Temp\bs_report.txt
+2026-12-02 11:39:22,876 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-02 14:33:38,883 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-11-24", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-02 14:33:47,316 [INFO] yaoyao: 002340 @ 2026-11-24 -> T conf=0.68 hits=[]
+2026-12-02 14:40:03,274 [INFO] yaoyao: 报告已写入 report.txt
+2026-12-02 16:21:18,420 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-02 16:21:18,455 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-11-24", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-02 16:43:27,649 [WARNING] yaoyao: 002340 @ 2026-11-24 -> E_DATA_MISSING: baostock 查询证券资料失败: context deadline exceeded
+2026-12-02 16:43:35,449 [INFO] yaoyao: 报告已写入 report.txt
+2026-12-02 16:47:48,088 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-02 16:47:48,127 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-11-24", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 08:42:52,857 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 08:42:52,879 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-11-24", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 08:43:44,540 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 08:43:44,564 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-11-24", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 08:56:53,975 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 08:56:53,991 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-11-24", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 08:57:23,510 [INFO] yaoyao: 002340 @ 2026-11-24 -> T conf=0.68 hits=[]
+2026-12-03 08:57:23,513 [INFO] yaoyao: 报告已写入 report.txt
+2026-12-03 09:36:58,410 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 09:36:58,429 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-11-24", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 10:15:29,406 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 10:15:29,445 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="sh.600000", trade_date="2026-11-30", event_side=None, event_degree=None, event_note=None, params_override=map[rsi:map[period:12]], strict_mode=false)
+2026-12-03 10:15:37,747 [INFO] yaoyao: 600000 @ 2026-11-30 -> L+ conf=0.56 hits=[S8 S13]
+2026-12-03 10:15:37,934 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 10:15:37,960 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="sh.600000", trade_date="2026-11-30", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 10:15:42,401 [INFO] yaoyao: 600000 @ 2026-11-30 -> L+ conf=0.53 hits=[S8 S13]
+2026-12-03 10:33:33,076 [INFO] yaoyao: 002340 @ 2026-11-24 -> T conf=0.68 hits=[]
+2026-12-03 10:33:49,206 [INFO] yaoyao: 报告已写入 report.txt
+2026-12-03 10:42:49,162 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 10:42:49,190 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-11-24", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 10:43:14,558 [WARNING] yaoyao: 002340 @ 2026-11-24 -> E_DATA_MISSING: baostock 查询交易日历失败: [10002008] 网络接收超时：read tcp 192.168.0.105:50865->114.94.20.42:10030: i/o timeout
+2026-12-03 10:43:14,560 [INFO] yaoyao: 报告已写入 report.txt
+2026-12-03 10:44:31,380 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 10:44:31,398 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 10:44:42,325 [INFO] yaoyao: 002340 @ 2026-12-02 -> T conf=0.58 hits=[]
+2026-12-03 10:44:42,326 [INFO] yaoyao: 报告已写入 report002340_1202.txt
+2026-12-03 10:45:16,577 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 10:45:16,603 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-11-24", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 10:45:21,917 [INFO] yaoyao: 002340 @ 2026-11-24 -> T conf=0.68 hits=[]
+2026-12-03 10:45:21,918 [INFO] yaoyao: 报告已写入 report002340_1124.txt
+2026-12-03 11:01:43,107 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:01:43,123 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="603093", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:01:50,653 [INFO] yaoyao: 603093 @ 2026-12-02 -> T conf=0.50 hits=[]
+2026-12-03 11:01:50,654 [INFO] yaoyao: 报告已写入 report603093_1202.txt
+2026-12-03 11:02:39,658 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:02:39,680 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:02:45,875 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-03 11:02:45,878 [INFO] yaoyao: 报告已写入 report002246_1202.txt
+2026-12-03 11:04:33,042 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:04:33,059 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:04:40,497 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-03 11:04:40,836 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:04:40,851 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-03", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:04:48,704 [WARNING] yaoyao: 002246 @ 2026-12-03 -> E_SUSPENDED: 当日停牌
+2026-12-03 11:05:02,412 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:02,425 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-20", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:02,449 [WARNING] yaoyao: 002246 @ 2026-11-20 -> E_DATA_MISSING: 无行情数据
+2026-12-03 11:05:02,585 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:02,634 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-23", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:02,638 [WARNING] yaoyao: 002246 @ 2026-11-23 -> E_DATA_MISSING: 无行情数据
+2026-12-03 11:05:02,733 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:02,753 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-26", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:02,753 [WARNING] yaoyao: 002246 @ 2026-11-26 -> E_DATA_MISSING: 无行情数据
+2026-12-03 11:05:02,851 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:02,872 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-27", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:02,873 [WARNING] yaoyao: 002246 @ 2026-11-27 -> E_DATA_MISSING: 无行情数据
+2026-12-03 11:05:02,967 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:02,985 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-30", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:02,986 [WARNING] yaoyao: 002246 @ 2026-11-30 -> E_DATA_MISSING: 无行情数据
+2026-12-03 11:05:03,067 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:03,083 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-01", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:03,084 [WARNING] yaoyao: 002246 @ 2026-12-01 -> E_DATA_MISSING: 无行情数据
+2026-12-03 11:05:03,167 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:03,184 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:03,185 [WARNING] yaoyao: 002246 @ 2026-12-02 -> E_DATA_MISSING: 无行情数据
+2026-12-03 11:05:08,210 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:08,238 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:08,240 [WARNING] yaoyao: 002246 @ 2026-12-02 -> E_DATA_MISSING: 无行情数据
+2026-12-03 11:05:13,016 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:13,051 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-10-30", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:13,060 [WARNING] yaoyao: 002246 @ 2026-10-30 -> E_LISTED_TOO_SHORT: 上市仅 12 个交易日，不足 60
+2026-12-03 11:05:13,237 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:13,274 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:13,279 [WARNING] yaoyao: 002246 @ 2026-11-10 -> E_LISTED_TOO_SHORT: 上市仅 19 个交易日，不足 60
+2026-12-03 11:05:13,377 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:13,401 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-17", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:13,404 [WARNING] yaoyao: 002246 @ 2026-11-17 -> E_LISTED_TOO_SHORT: 上市仅 24 个交易日，不足 60
+2026-12-03 11:05:13,535 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:13,563 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-20", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:13,565 [WARNING] yaoyao: 002246 @ 2026-11-20 -> E_LISTED_TOO_SHORT: 上市仅 27 个交易日，不足 60
+2026-12-03 11:05:13,669 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:13,684 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-23", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:13,685 [WARNING] yaoyao: 002246 @ 2026-11-23 -> E_LISTED_TOO_SHORT: 上市仅 28 个交易日，不足 60
+2026-12-03 11:05:13,814 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:13,840 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-26", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:13,843 [WARNING] yaoyao: 002246 @ 2026-11-26 -> E_LISTED_TOO_SHORT: 上市仅 31 个交易日，不足 60
+2026-12-03 11:05:13,945 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:13,968 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-27", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:13,970 [WARNING] yaoyao: 002246 @ 2026-11-27 -> E_LISTED_TOO_SHORT: 上市仅 32 个交易日，不足 60
+2026-12-03 11:05:14,112 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:14,129 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-30", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:14,132 [WARNING] yaoyao: 002246 @ 2026-11-30 -> E_LISTED_TOO_SHORT: 上市仅 33 个交易日，不足 60
+2026-12-03 11:05:14,265 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:14,282 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-01", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:14,287 [WARNING] yaoyao: 002246 @ 2026-12-01 -> E_LISTED_TOO_SHORT: 上市仅 34 个交易日，不足 60
+2026-12-03 11:05:14,405 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:14,430 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:14,431 [WARNING] yaoyao: 002246 @ 2026-12-02 -> E_LISTED_TOO_SHORT: 上市仅 35 个交易日，不足 60
+2026-12-03 11:05:21,088 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:21,113 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-20", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:27,443 [INFO] yaoyao: 002246 @ 2026-11-20 -> E conf=0.80 hits=[]
+2026-12-03 11:05:27,610 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:27,641 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-26", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:39,046 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-03 11:05:39,223 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:39,312 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-27", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:05:52,286 [INFO] yaoyao: 002246 @ 2026-11-27 -> T conf=0.65 hits=[]
+2026-12-03 11:05:52,393 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:05:52,417 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-30", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:06:01,238 [INFO] yaoyao: 002246 @ 2026-11-30 -> T conf=0.50 hits=[]
+2026-12-03 11:06:01,346 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:06:01,364 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-01", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:06:13,624 [INFO] yaoyao: 002246 @ 2026-12-01 -> L+ conf=0.35 hits=[S8 S12]
+2026-12-03 11:06:13,737 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:06:13,761 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:06:20,801 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-03 11:28:20,956 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:28:20,980 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="300469", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:28:36,551 [WARNING] yaoyao: 300469 @ 2026-12-02 -> E_DATA_MISSING: baostock 查询交易日历失败: [10002008] 网络接收超时：read tcp 192.168.0.105:54096->114.94.20.42:10030: i/o timeout
+2026-12-03 11:28:36,554 [INFO] yaoyao: 报告已写入 report.txt
+2026-12-03 11:28:47,918 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 11:28:47,942 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="300469", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 11:28:52,040 [INFO] yaoyao: 300469 @ 2026-12-02 -> T conf=0.53 hits=[]
+2026-12-03 11:28:52,041 [INFO] yaoyao: 报告已写入 report.txt
+2026-12-03 15:36:40,774 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 15:36:40,803 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 15:36:47,437 [INFO] yaoyao: GetBars 共 250 根，已写入 output\002246.csv
+2026-12-03 15:36:47,438 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-03 15:37:20,100 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 15:37:20,118 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 15:37:35,414 [WARNING] yaoyao: 002246 @ 2026-12-02 -> E_DATA_MISSING: baostock 查询交易日历失败: [10002008] 网络接收超时：read tcp 192.168.0.105:51099->114.94.20.42:10030: i/o timeout
+2026-12-03 15:37:40,570 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 15:37:40,595 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 15:37:54,190 [INFO] yaoyao: GetBars 共 250 根，已写入 output\002246.csv
+2026-12-03 15:37:54,191 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-03 17:14:41,401 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 17:14:41,419 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-26", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 17:14:41,465 [INFO] yaoyao: GetBars 共 246 根，已写入 output\002246.csv
+2026-12-03 17:14:41,465 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-03 17:14:41,565 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 17:14:41,582 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-27", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 17:14:41,633 [INFO] yaoyao: GetBars 共 246 根，已写入 output\002246.csv
+2026-12-03 17:14:41,633 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-03 17:14:41,764 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 17:14:41,783 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-30", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 17:14:41,833 [INFO] yaoyao: GetBars 共 246 根，已写入 output\002246.csv
+2026-12-03 17:14:41,834 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-03 17:14:41,951 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 17:14:41,973 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-01", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 17:14:42,016 [INFO] yaoyao: GetBars 共 246 根，已写入 output\002246.csv
+2026-12-03 17:14:42,017 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-03 17:14:42,130 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 17:14:42,145 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 17:14:42,190 [INFO] yaoyao: GetBars 共 246 根，已写入 output\002246.csv
+2026-12-03 17:14:42,191 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-03 17:16:33,478 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 17:16:33,502 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 17:16:38,776 [INFO] yaoyao: GetBars 共 250 根，已写入 output\002246.csv
+2026-12-03 17:16:38,776 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-03 17:16:38,926 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 17:16:38,950 [WARNING] yaoyao: --data-dir 与 K 线输出目录相同（output），本次跳过落盘以免覆盖数据源
+2026-12-03 17:16:38,950 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-01", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 17:16:38,955 [INFO] yaoyao: 002246 @ 2026-12-01 -> L+ conf=0.35 hits=[S8 S12]
+2026-12-03 17:16:52,147 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-03 17:16:52,180 [WARNING] yaoyao: --data-dir 与 K 线输出目录相同（output），本次跳过落盘以免覆盖数据源
+2026-12-03 17:16:52,180 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-26", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-03 17:16:52,184 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-04 09:25:05,155 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 09:25:05,182 [WARNING] yaoyao: --data-dir 与 K 线输出目录相同（output），本次跳过落盘以免覆盖数据源
+2026-12-04 09:25:05,182 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-01", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-04 09:25:05,231 [INFO] yaoyao: 002246 @ 2026-12-01 -> L+ conf=0.35 hits=[S8 S12]
+2026-12-04 09:25:05,367 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 09:25:05,400 [WARNING] yaoyao: --data-dir 与 K 线输出目录相同（output），本次跳过落盘以免覆盖数据源
+2026-12-04 09:25:05,400 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-04 09:25:05,405 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-04 09:25:10,111 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 09:25:10,132 [WARNING] yaoyao: --data-dir 与 K 线输出目录相同（output），本次跳过落盘以免覆盖数据源
+2026-12-04 09:25:10,133 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-11-28", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-04 09:25:10,137 [WARNING] yaoyao: 状态快照日期 2026-12-02 晚于本次交易日 2026-11-27，本次不恢复状态
+2026-12-04 09:25:10,137 [INFO] yaoyao: 002246 @ 2026-11-27 -> T conf=0.65 hits=[]
+2026-12-04 09:25:10,250 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 09:25:10,270 [WARNING] yaoyao: --data-dir 与 K 线输出目录相同（output），本次跳过落盘以免覆盖数据源
+2026-12-04 09:25:10,277 [INFO] yaoyao: 002246 @ 2026-11-19 -> T conf=0.60 hits=[]
+2026-12-04 09:25:10,280 [INFO] yaoyao: 002246 @ 2026-11-20 -> E conf=0.80 hits=[]
+2026-12-04 09:25:10,281 [INFO] yaoyao: 002246 @ 2026-11-23 -> T conf=0.60 hits=[]
+2026-12-04 09:25:10,283 [INFO] yaoyao: 002246 @ 2026-11-24 -> T conf=0.50 hits=[]
+2026-12-04 09:25:10,286 [INFO] yaoyao: 002246 @ 2026-11-25 -> T conf=0.50 hits=[]
+2026-12-04 09:25:10,288 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-04 09:25:10,290 [INFO] yaoyao: 002246 @ 2026-11-27 -> T conf=0.65 hits=[]
+2026-12-04 09:25:10,291 [INFO] yaoyao: 002246 @ 2026-11-30 -> T conf=0.50 hits=[]
+2026-12-04 09:25:10,292 [INFO] yaoyao: 002246 @ 2026-12-01 -> L+ conf=0.35 hits=[S8 S12]
+2026-12-04 09:25:10,293 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-04 09:25:49,254 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 09:25:49,278 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-04 09:25:49,334 [INFO] yaoyao: GetBars 共 160 根，已写入 output\600000.csv
+2026-12-04 09:25:49,335 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-04 15:28:01,004 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 15:28:01,035 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-04 15:28:01,068 [INFO] yaoyao: GetBars 共 160 根，已写入 output\600000_2026-11-10_20261204-152801-000.csv
+2026-12-04 15:28:01,068 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-04 15:28:01,570 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 15:28:01,608 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-09", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-04 15:28:01,641 [INFO] yaoyao: GetBars 共 159 根，已写入 output\600000_2026-11-09_20261204-152801-000.csv
+2026-12-04 15:28:01,641 [INFO] yaoyao: 600000 @ 2026-11-09 -> T conf=0.63 hits=[]
+2026-12-04 15:28:33,477 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 15:28:33,512 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-04 15:28:33,540 [INFO] yaoyao: GetBars 共 160 根，已写入 output\600000_2026-11-10_20261204-152833.514.csv
+2026-12-04 15:28:33,542 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-04 15:36:00,979 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 15:36:00,997 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-04 15:36:01,024 [INFO] yaoyao: GetBars 共 160 根，已写入 output\600000_2026-11-10_20261204-153600.998.csv
+2026-12-04 15:36:01,025 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-04 15:36:01,148 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-04 15:36:01,180 [WARNING] yaoyao: --data-dir 与 K 线输出目录相同（output），本次跳过落盘以免覆盖数据源
+2026-12-04 15:36:01,180 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-04 15:36:01,185 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-05 09:47:25,396 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 09:47:25,715 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-05 09:47:43,758 [INFO] yaoyao: GetBars 共 250 根，已写入 output\600000_2026-11-10_20261205-094743.734.csv
+2026-12-05 09:47:43,759 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-05 09:48:12,298 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 09:48:12,314 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-05 09:48:30,942 [WARNING] yaoyao: 600000 @ 2026-11-10 -> E_DATA_MISSING: baostock 查询交易日历失败: [10002008] 网络接收超时：read tcp 192.168.0.105:52668->114.94.20.42:10030: i/o timeout
+2026-12-05 09:48:50,083 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 09:48:50,341 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="600000", trade_date="2026-11-10", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-05 09:49:11,566 [INFO] yaoyao: GetBars 共 250 根，已写入 output\600000_2026-11-10_20261205-094911.541.csv
+2026-12-05 09:49:11,566 [INFO] yaoyao: 600000 @ 2026-11-10 -> T conf=0.63 hits=[]
+2026-12-05 10:31:02,577 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 10:31:02,597 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-12-04", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-05 10:31:18,071 [WARNING] yaoyao: 002340 @ 2026-12-04 -> E_DATA_MISSING: baostock 读取交易日历失败: [10002008] 网络接收超时：read tcp 192.168.0.105:54808->114.94.20.42:10030: i/o timeout
+2026-12-05 10:31:18,076 [INFO] yaoyao: 报告已写入 report002340_1204.txt
+2026-12-05 10:32:26,743 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 10:32:26,764 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-12-04", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-05 10:32:44,155 [WARNING] yaoyao: 002340 @ 2026-12-04 -> E_DATA_MISSING: baostock 读取交易日历失败: [10002008] 网络接收超时：read tcp 192.168.0.105:58563->114.94.20.42:10030: i/o timeout
+2026-12-05 10:32:44,157 [INFO] yaoyao: 报告已写入 report002340_1204.txt
+2026-12-05 10:34:05,542 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 10:34:05,564 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-12-04", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-05 10:34:24,888 [INFO] yaoyao: GetBars 共 250 根，已写入 output\002340_2026-12-04_20261205-103424.884.csv
+2026-12-05 10:34:24,888 [INFO] yaoyao: 002340 @ 2026-12-04 -> L+ conf=0.50 hits=[S8 S13 MACD 红柱收窄]
+2026-12-05 10:34:24,890 [INFO] yaoyao: 报告已写入 report002340_1204.txt
+2026-12-05 17:39:04,966 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 17:39:39,072 [INFO] yaoyao: 002340 @ 2026-11-09 -> T conf=0.58 hits=[]
+2026-12-05 17:39:50,748 [INFO] yaoyao: 002340 @ 2026-11-10 -> T conf=0.58 hits=[]
+2026-12-05 17:54:26,877 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 17:54:53,825 [INFO] yaoyao: 002340 @ 2026-11-09 -> T conf=0.58 hits=[]
+2026-12-05 17:54:55,849 [INFO] yaoyao: 002340 @ 2026-11-10 -> T conf=0.58 hits=[]
+2026-12-05 17:54:58,352 [INFO] yaoyao: 002340 @ 2026-11-11 -> T conf=0.58 hits=[]
+2026-12-05 17:55:00,734 [INFO] yaoyao: 002340 @ 2026-11-12 -> T conf=0.58 hits=[]
+2026-12-05 17:55:04,261 [INFO] yaoyao: 002340 @ 2026-11-13 -> T conf=0.63 hits=[]
+2026-12-05 17:55:07,020 [INFO] yaoyao: 002340 @ 2026-11-16 -> T conf=0.63 hits=[]
+2026-12-05 17:57:11,606 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 17:57:11,641 [INFO] yaoyao: 002246 @ 2026-11-05 -> T conf=0.40 hits=[]
+2026-12-05 17:57:11,662 [INFO] yaoyao: 002246 @ 2026-11-06 -> L- conf=0.28 hits=[S8 MACD 绿柱收窄]
+2026-12-05 17:57:11,686 [INFO] yaoyao: 002246 @ 2026-11-09 -> L- conf=0.44 hits=[S8 MACD 红柱收窄]
+2026-12-05 17:57:11,704 [INFO] yaoyao: 002246 @ 2026-11-10 -> L- conf=0.43 hits=[S8 S12]
+2026-12-05 17:57:11,725 [INFO] yaoyao: 002246 @ 2026-11-11 -> T conf=0.50 hits=[]
+2026-12-05 17:57:11,746 [INFO] yaoyao: 002246 @ 2026-11-12 -> T conf=0.60 hits=[]
+2026-12-05 17:57:11,769 [INFO] yaoyao: 002246 @ 2026-11-13 -> T conf=0.60 hits=[]
+2026-12-05 17:57:11,789 [INFO] yaoyao: 002246 @ 2026-11-16 -> T conf=0.55 hits=[]
+2026-12-05 17:57:11,808 [INFO] yaoyao: 002246 @ 2026-11-17 -> T conf=0.72 hits=[]
+2026-12-05 17:57:11,829 [INFO] yaoyao: 002246 @ 2026-11-18 -> T conf=0.60 hits=[]
+2026-12-05 17:57:11,853 [INFO] yaoyao: 002246 @ 2026-11-19 -> T conf=0.60 hits=[]
+2026-12-05 17:57:11,874 [INFO] yaoyao: 002246 @ 2026-11-20 -> E conf=0.80 hits=[]
+2026-12-05 17:57:11,893 [INFO] yaoyao: 002246 @ 2026-11-23 -> T conf=0.60 hits=[]
+2026-12-05 17:57:11,914 [INFO] yaoyao: 002246 @ 2026-11-24 -> T conf=0.50 hits=[]
+2026-12-05 17:57:11,936 [INFO] yaoyao: 002246 @ 2026-11-25 -> T conf=0.50 hits=[]
+2026-12-05 17:57:11,958 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-05 17:57:11,979 [INFO] yaoyao: 002246 @ 2026-11-27 -> T conf=0.65 hits=[]
+2026-12-05 17:57:11,999 [INFO] yaoyao: 002246 @ 2026-11-30 -> T conf=0.50 hits=[]
+2026-12-05 17:57:12,020 [INFO] yaoyao: 002246 @ 2026-12-01 -> L+ conf=0.35 hits=[S8 S12]
+2026-12-05 17:57:12,041 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-05 17:57:55,604 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 17:57:55,621 [INFO] yaoyao: 002246 @ 2026-11-05 -> T conf=0.40 hits=[]
+2026-12-05 17:57:55,626 [INFO] yaoyao: 002246 @ 2026-11-06 -> L- conf=0.28 hits=[S8 MACD 绿柱收窄]
+2026-12-05 17:57:55,644 [INFO] yaoyao: 002246 @ 2026-11-09 -> L- conf=0.44 hits=[S8 MACD 红柱收窄]
+2026-12-05 17:57:55,647 [INFO] yaoyao: 002246 @ 2026-11-10 -> L- conf=0.43 hits=[S8 S12]
+2026-12-05 17:57:55,651 [INFO] yaoyao: 002246 @ 2026-11-11 -> T conf=0.50 hits=[]
+2026-12-05 17:57:55,667 [INFO] yaoyao: 002246 @ 2026-11-12 -> T conf=0.60 hits=[]
+2026-12-05 17:57:55,673 [INFO] yaoyao: 002246 @ 2026-11-13 -> T conf=0.60 hits=[]
+2026-12-05 17:57:55,679 [INFO] yaoyao: 002246 @ 2026-11-16 -> T conf=0.55 hits=[]
+2026-12-05 17:57:55,700 [INFO] yaoyao: 002246 @ 2026-11-17 -> T conf=0.72 hits=[]
+2026-12-05 17:57:55,720 [INFO] yaoyao: 002246 @ 2026-11-18 -> T conf=0.60 hits=[]
+2026-12-05 17:57:55,741 [INFO] yaoyao: 002246 @ 2026-11-19 -> T conf=0.60 hits=[]
+2026-12-05 17:57:55,764 [INFO] yaoyao: 002246 @ 2026-11-20 -> E conf=0.80 hits=[]
+2026-12-05 17:57:55,785 [INFO] yaoyao: 002246 @ 2026-11-23 -> T conf=0.60 hits=[]
+2026-12-05 17:57:55,807 [INFO] yaoyao: 002246 @ 2026-11-24 -> T conf=0.50 hits=[]
+2026-12-05 17:57:55,825 [INFO] yaoyao: 002246 @ 2026-11-25 -> T conf=0.50 hits=[]
+2026-12-05 17:57:55,844 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-05 17:57:55,861 [INFO] yaoyao: 002246 @ 2026-11-27 -> T conf=0.65 hits=[]
+2026-12-05 17:57:55,878 [INFO] yaoyao: 002246 @ 2026-11-30 -> T conf=0.50 hits=[]
+2026-12-05 17:57:55,896 [INFO] yaoyao: 002246 @ 2026-12-01 -> L+ conf=0.35 hits=[S8 S12]
+2026-12-05 17:57:55,915 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-05 17:59:23,309 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 17:59:23,331 [INFO] yaoyao: 002246 @ 2026-11-05 -> T conf=0.40 hits=[]
+2026-12-05 17:59:23,336 [INFO] yaoyao: 002246 @ 2026-11-06 -> L- conf=0.28 hits=[S8 MACD 绿柱收窄]
+2026-12-05 17:59:23,338 [INFO] yaoyao: 002246 @ 2026-11-09 -> L- conf=0.44 hits=[S8 MACD 红柱收窄]
+2026-12-05 17:59:23,341 [INFO] yaoyao: 002246 @ 2026-11-10 -> L- conf=0.43 hits=[S8 S12]
+2026-12-05 17:59:23,345 [INFO] yaoyao: 002246 @ 2026-11-11 -> T conf=0.50 hits=[]
+2026-12-05 17:59:23,348 [INFO] yaoyao: 002246 @ 2026-11-12 -> T conf=0.60 hits=[]
+2026-12-05 17:59:23,351 [INFO] yaoyao: 002246 @ 2026-11-13 -> T conf=0.60 hits=[]
+2026-12-05 17:59:23,354 [INFO] yaoyao: 002246 @ 2026-11-16 -> T conf=0.55 hits=[]
+2026-12-05 17:59:23,355 [INFO] yaoyao: 002246 @ 2026-11-17 -> T conf=0.72 hits=[]
+2026-12-05 17:59:23,374 [INFO] yaoyao: 002246 @ 2026-11-18 -> T conf=0.60 hits=[]
+2026-12-05 17:59:23,390 [INFO] yaoyao: 002246 @ 2026-11-19 -> T conf=0.60 hits=[]
+2026-12-05 17:59:23,409 [INFO] yaoyao: 002246 @ 2026-11-20 -> E conf=0.80 hits=[]
+2026-12-05 17:59:23,429 [INFO] yaoyao: 002246 @ 2026-11-23 -> T conf=0.60 hits=[]
+2026-12-05 17:59:23,453 [INFO] yaoyao: 002246 @ 2026-11-24 -> T conf=0.50 hits=[]
+2026-12-05 17:59:23,473 [INFO] yaoyao: 002246 @ 2026-11-25 -> T conf=0.50 hits=[]
+2026-12-05 17:59:23,493 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-05 17:59:23,516 [INFO] yaoyao: 002246 @ 2026-11-27 -> T conf=0.65 hits=[]
+2026-12-05 17:59:23,538 [INFO] yaoyao: 002246 @ 2026-11-30 -> T conf=0.50 hits=[]
+2026-12-05 17:59:23,559 [INFO] yaoyao: 002246 @ 2026-12-01 -> L+ conf=0.35 hits=[S8 S12]
+2026-12-05 17:59:23,577 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-05 18:10:55,246 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 18:11:16,248 [INFO] yaoyao: 002340 @ 2026-11-09 -> T conf=0.58 hits=[]
+2026-12-05 18:11:16,250 [INFO] yaoyao: 002340 @ 2026-11-10 -> T conf=0.58 hits=[]
+2026-12-05 18:11:16,251 [INFO] yaoyao: 002340 @ 2026-11-11 -> T conf=0.58 hits=[]
+2026-12-05 18:11:16,252 [INFO] yaoyao: 002340 @ 2026-11-12 -> T conf=0.58 hits=[]
+2026-12-05 18:11:16,252 [INFO] yaoyao: 002340 @ 2026-11-13 -> T conf=0.63 hits=[]
+2026-12-05 18:11:16,253 [INFO] yaoyao: 002340 @ 2026-11-16 -> T conf=0.63 hits=[]
+2026-12-05 18:11:16,253 [INFO] yaoyao: 002340 @ 2026-11-17 -> T conf=0.68 hits=[]
+2026-12-05 18:11:16,253 [INFO] yaoyao: 002340 @ 2026-11-18 -> T conf=0.63 hits=[]
+2026-12-05 18:11:16,254 [INFO] yaoyao: 002340 @ 2026-11-19 -> T conf=0.63 hits=[]
+2026-12-05 18:11:16,255 [INFO] yaoyao: 002340 @ 2026-11-20 -> T conf=0.63 hits=[]
+2026-12-05 18:11:16,256 [INFO] yaoyao: 002340 @ 2026-11-23 -> T conf=0.63 hits=[]
+2026-12-05 18:11:16,257 [INFO] yaoyao: 002340 @ 2026-11-24 -> T conf=0.68 hits=[]
+2026-12-05 18:11:16,257 [INFO] yaoyao: 002340 @ 2026-11-25 -> T conf=0.68 hits=[]
+2026-12-05 18:11:16,257 [INFO] yaoyao: 002340 @ 2026-11-26 -> T conf=0.63 hits=[]
+2026-12-05 18:11:16,258 [INFO] yaoyao: 002340 @ 2026-11-27 -> T conf=0.68 hits=[]
+2026-12-05 18:11:16,259 [INFO] yaoyao: 002340 @ 2026-11-30 -> T conf=0.80 hits=[]
+2026-12-05 18:11:16,259 [INFO] yaoyao: 002340 @ 2026-12-01 -> T conf=0.80 hits=[]
+2026-12-05 18:11:16,260 [INFO] yaoyao: 002340 @ 2026-12-02 -> T conf=0.58 hits=[]
+2026-12-05 18:11:16,261 [INFO] yaoyao: 002340 @ 2026-12-03 -> T conf=0.58 hits=[]
+2026-12-05 18:11:16,261 [INFO] yaoyao: 002340 @ 2026-12-04 -> L+ conf=0.50 hits=[S8 S13 MACD 红柱收窄]
+2026-12-05 18:11:16,264 [INFO] yaoyao: 报告已写入 report002340_1204.txt
+2026-12-05 19:41:31,274 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 19:41:31,294 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002340", trade_date="2026-12-04", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-05 19:41:40,743 [INFO] yaoyao: GetBars 共 250 根，已写入 output\002340_2026-12-04_20261205-194140.739.csv
+2026-12-05 19:41:40,744 [INFO] yaoyao: 002340 @ 2026-12-04 -> L+ conf=0.50 hits=[S8 S13 MACD 红柱收窄]
+2026-12-05 19:41:40,746 [INFO] yaoyao: 报告已写入 report002340_1204.txt
+2026-12-05 19:52:44,053 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 19:53:04,129 [INFO] yaoyao: 002246 @ 2026-11-09 -> L+ conf=0.44 hits=[S8 MACD 红柱收窄]
+2026-12-05 19:53:04,130 [INFO] yaoyao: 002246 @ 2026-11-10 -> L+ conf=0.43 hits=[S8 S12]
+2026-12-05 19:53:04,130 [INFO] yaoyao: 002246 @ 2026-11-11 -> T conf=0.50 hits=[]
+2026-12-05 19:53:04,130 [INFO] yaoyao: 002246 @ 2026-11-12 -> T conf=0.60 hits=[]
+2026-12-05 19:53:04,130 [INFO] yaoyao: 002246 @ 2026-11-13 -> T conf=0.60 hits=[]
+2026-12-05 19:53:04,131 [INFO] yaoyao: 002246 @ 2026-11-16 -> T conf=0.55 hits=[]
+2026-12-05 19:53:04,132 [INFO] yaoyao: 002246 @ 2026-11-17 -> T conf=0.72 hits=[]
+2026-12-05 19:53:04,132 [INFO] yaoyao: 002246 @ 2026-11-18 -> T conf=0.60 hits=[]
+2026-12-05 19:53:04,132 [INFO] yaoyao: 002246 @ 2026-11-19 -> T conf=0.60 hits=[]
+2026-12-05 19:53:04,133 [INFO] yaoyao: 002246 @ 2026-11-20 -> E conf=0.80 hits=[]
+2026-12-05 19:53:04,135 [INFO] yaoyao: 002246 @ 2026-11-23 -> T conf=0.60 hits=[]
+2026-12-05 19:53:04,135 [INFO] yaoyao: 002246 @ 2026-11-24 -> T conf=0.50 hits=[]
+2026-12-05 19:53:04,136 [INFO] yaoyao: 002246 @ 2026-11-25 -> T conf=0.50 hits=[]
+2026-12-05 19:53:04,136 [INFO] yaoyao: 002246 @ 2026-11-26 -> T conf=0.77 hits=[]
+2026-12-05 19:53:04,137 [INFO] yaoyao: 002246 @ 2026-11-27 -> T conf=0.65 hits=[]
+2026-12-05 19:53:04,138 [INFO] yaoyao: 002246 @ 2026-11-30 -> T conf=0.50 hits=[]
+2026-12-05 19:53:04,138 [INFO] yaoyao: 002246 @ 2026-12-01 -> L+ conf=0.35 hits=[S8 S12]
+2026-12-05 19:53:04,139 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-05 19:53:04,139 [INFO] yaoyao: 002246 @ 2026-12-03 -> E conf=0.90 hits=[]
+2026-12-05 19:53:04,140 [INFO] yaoyao: 002246 @ 2026-12-04 -> E conf=0.35 hits=[]
+2026-12-05 19:53:04,142 [INFO] yaoyao: 报告已写入 report002246_1204.txt
+2026-12-05 20:08:27,808 [INFO] yaoyao: 日志文件目录: D:\work\yaoyao-stock-go\logs
+2026-12-05 20:08:27,833 [INFO] yaoyao: 单日判定 evaluate(): EvaluateRequest(stock_code="002246", trade_date="2026-12-02", event_side=None, event_degree=None, event_note=None, params_override=map[], strict_mode=false)
+2026-12-05 20:08:27,882 [INFO] yaoyao: GetBars 共 250 根，已写入 output\002246_2026-12-02_20261205-200827.836.csv
+2026-12-05 20:08:27,883 [INFO] yaoyao: 002246 @ 2026-12-02 -> L+ conf=0.37 hits=[S8 S12]
+2026-12-05 20:08:27,885 [INFO] yaoyao: 报告已写入 output\report002246_1204.txt

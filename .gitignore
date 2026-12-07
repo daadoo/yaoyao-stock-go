@@ -18,9 +18,12 @@ coverage.txt
 coverage.xml
 *.coverprofile
 profile.cov
+results.jsonl
+report.txt
 
 # Dependency directories (remove the comment below to include it)
 # vendor/
+tmp_cmp/
 
 # Go workspace file
 go.work
